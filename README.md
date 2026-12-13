@@ -1,5 +1,8 @@
 # 🏗️ Terraform Templates
 
+> **Write-up:** [how this project is built, decision by decision](https://ajayautade.com/projects/terraform-templates) · **Related:** [Six Terraform templates for AWS, and what to add before a team uses them](https://ajayautade.com/blog/terraform-templates-aws-starting-points)
+
+
 Ready-to-use Terraform templates for provisioning AWS infrastructure. Just plug in your values and run `terraform apply`.
 
 > No more writing Terraform from scratch. Copy a template, edit the variables, and deploy.
